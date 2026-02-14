@@ -1,0 +1,6 @@
+1. knot help – Display help and available commands.
+2. knot init – Initialize a new Knot repository in the current folder.
+3. knot add <filename1> <filename2> ... – Stage one or more files for the next commit.
+4. knot --version – Display the current version of Knot.
+5. knot --feature – List all implemented features.
+6. knot knot – Show the ASCII banner with tagline and mini version control info.
